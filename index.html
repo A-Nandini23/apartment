@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyView Apartments</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+header h2{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1400") center/cover;
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.hero button{
+    padding:15px 35px;
+    border:none;
+    background:#38bdf8;
+    color:white;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.search{
+    width:80%;
+    margin:auto;
+    margin-top:-45px;
+    background:white;
+    padding:25px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.search input,
+.search select,
+.search button{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.search button{
+    background:#0ea5e9;
+    color:white;
+    border:none;
+}
+
+section{
+    width:90%;
+    margin:70px auto;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.price{
+    color:#0284c7;
+    font-size:24px;
+    margin:10px 0;
+}
+
+.card button{
+    margin-top:15px;
+    padding:10px 20px;
+    background:#0ea5e9;
+    color:white;
+    border:none;
+    border-radius:8px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.feature-box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.testimonial{
+    background:#0f172a;
+    color:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.contact{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact button{
+    background:#0284c7;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🏙 SkyView Apartments</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Apartments</a>
+<a href="#">Amenities</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Luxury Living Starts Here</h1>
+<p>Find stylish apartments with premium amenities.</p>
+<button>Explore Now</button>
+</div>
+</div>
+
+<div class="search">
+<input type="text" placeholder="Location">
+<select>
+<option>Apartment Type</option>
+<option>1 BHK</option>
+<option>2 BHK</option>
+<option>3 BHK</option>
+</select>
+
+<select>
+<option>Budget</option>
+<option>$500-$1000</option>
+<option>$1000-$2000</option>
+<option>$2000+</option>
+</select>
+
+<button>Search</button>
+</div>
+
+<section>
+<h2 class="title">Featured Apartments</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700">
+<div class="card-content">
+<h3>Lake View Apartment</h3>
+<div class="price">$1,350 / Month</div>
+<p>2 Bedrooms • 2 Bathrooms • Balcony • Parking</p>
+<button>View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700">
+<div class="card-content">
+<h3>City Heights</h3>
+<div class="price">$980 / Month</div>
+<p>1 Bedroom • Gym • Swimming Pool</p>
+<button>View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=700">
+<div class="card-content">
+<h3>Premium Residence</h3>
+<div class="price">$1,850 / Month</div>
+<p>3 Bedrooms • Garden • Security</p>
+<button>View Details</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Amenities</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<h3>🏊 Swimming Pool</h3>
+<p>Luxury outdoor pool.</p>
+</div>
+
+<div class="feature-box">
+<h3>💪 Fitness Center</h3>
+<p>Modern gym equipment.</p>
+</div>
+
+<div class="feature-box">
+<h3>🚗 Parking</h3>
+<p>Secure underground parking.</p>
+</div>
+
+<div class="feature-box">
+<h3>🛡 24/7 Security</h3>
+<p>Safe gated community.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="testimonial">
+<h2>What Our Residents Say</h2>
+<br>
+<p>"Excellent apartments with amazing facilities and friendly management!"</p>
+<h4>- Sarah Williams</h4>
+</div>
+</section>
+
+<section>
+<div class="contact">
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Inquiry</button>
+
+</div>
+</section>
+
+<footer>
+© 2026 SkyView Apartments | Designed with HTML & CSS
+</footer>
+
+</body>
+</html>
